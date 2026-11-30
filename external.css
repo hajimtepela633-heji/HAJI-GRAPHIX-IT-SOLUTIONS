@@ -1,0 +1,172 @@
+
+header{
+	background-color: navy;
+	font-family: arial, sans-serif;
+
+
+}
+
+header h1{
+	color: white;
+	text-align: center;
+	padding-top: 5px;
+}
+
+
+.home img{
+
+	display: flex;
+	width: 75px;
+	border: 5px solid burlywood;
+	border-radius: 100px;
+	margin-bottom: 5px;
+
+
+}
+
+
+
+.navbar{
+	background: grey;
+	padding: 10px;
+
+}
+
+.na-link{
+	background: ghostwhite;
+	display: flex;
+	padding: 10px;
+	text-decoration: none;
+	 justify-content: center;
+
+}
+
+
+.rank{
+	display: inline;
+	
+	}
+
+	.rank a{
+		width: 50px;
+		background: rgba(0, 0, 0, 1.0);
+		text-decoration: none;
+	      padding: 20px;
+	      color: white;
+
+	}
+
+
+	.rank a:hover{
+		background:tomato;
+		color: white;
+
+	}
+
+	
+footer{
+	background-color: rgba(0, 0, 0, 1.0);
+	color: white;
+	margin-top: 100px;
+	text-align: center;
+	padding: 5px;
+	min-width: 700px;
+}
+
+.image{
+	background-color: white;
+
+}
+
+.image img{
+	width: 25px;
+	padding: 5px;
+
+}
+
+
+/* RESPONSIVE WEBSITE */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+}
+
+header h1 {
+    font-size: 26px;
+    padding: 10px;
+}
+
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.na-link {
+    width: 100%;
+}
+
+.na-link ul {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.rank a {
+    display: inline-block;
+    width: auto;
+}
+
+/* MOBILE PHONE */
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 20px;
+        padding: 10px 5px;
+    }
+
+    .home img {
+        width: 60px;
+    }
+
+    .navbar {
+        padding: 5px;
+    }
+
+    .na-link {
+        padding: 5px;
+    }
+
+    .rank {
+        display: inline-block;
+        margin: 3px;
+    }
+
+    .rank a {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+
+    footer {
+        min-width: 0;
+        width: 100%;
+        margin-top: 40px;
+        padding: 10px;
+    }
+
+    footer h2 {
+        font-size: 16px;
+    }
+
+    .image img {
+        width: 25px;
+    }
+
+}
+

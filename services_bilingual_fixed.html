@@ -1,0 +1,1322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IT Services | Haji Graphix & IT Solutions</title>
+
+    <link rel="stylesheet" href="external.css">
+    <link rel="icon" href="image/icons/hajay2.jpg">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: #10243e;
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo img {
+            width: 65px;
+            height: 65px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .logo h2 {
+            font-size: 19px;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 9px 13px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            background: #f0a500;
+            color: #10243e;
+        }
+
+        /* HERO */
+        .service-hero {
+            background: linear-gradient(120deg, #10243e, #176b87);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .service-hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .service-hero p {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* MAIN CONTENT */
+        .service-container {
+            width: 90%;
+            max-width: 1150px;
+            margin: 35px auto;
+        }
+
+        .service-section {
+            background: white;
+            margin-bottom: 35px;
+            padding: 28px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        .service-section h2 {
+            color: #10243e;
+            border-bottom: 3px solid #f0a500;
+            padding-bottom: 10px;
+        }
+
+        .service-section h3 {
+            color: #176b87;
+            margin-top: 25px;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            margin: 20px 0;
+        }
+
+        .service-card {
+            background: #f4f7fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #176b87;
+        }
+
+        .service-card h3 {
+            margin-top: 0;
+        }
+
+        ul, ol {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* TABLES */
+        .table-wrapper {
+            width: 100%;
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            min-width: 550px;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #10243e;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f2f5f8;
+        }
+
+        /* NOTICES */
+        .notice {
+            background: #fff4d6;
+            border-left: 5px solid #f0a500;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .security-notice {
+            background: #e8f5e9;
+            border-left: 5px solid #26834a;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        /* QUESTIONS */
+        .question-card {
+            background: #f4f7fa;
+            padding: 17px;
+            margin: 15px 0;
+            border-radius: 7px;
+        }
+
+        .question-card h4 {
+            color: #10243e;
+            margin: 0 0 8px;
+        }
+
+        /* CONTACT */
+        .contact-section {
+            background: #10243e;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 10px;
+            margin-bottom: 35px;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: #f0a500;
+            color: #10243e;
+            text-decoration: none;
+            padding: 12px 25px;
+            margin-top: 12px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .contact-btn:hover {
+            background: white;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 15px 0;
+        }
+
+        .social-links img {
+            width: 27px;
+            height: 27px;
+            object-fit: contain;
+        }
+
+
+
+
+/* SERVICE REQUEST FORM */
+
+.request-form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    margin-bottom: 35px;
+}
+
+.request-form h2 {
+    color: #10243e;
+    border-bottom: 3px solid #f0a500;
+    padding-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #10243e;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: normal;
+}
+
+.checkbox-group input {
+    width: auto;
+}
+
+.submit-request {
+    background: #10243e;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit-request:hover {
+    background: #176b87;
+}
+
+@media (max-width: 700px) {
+    .request-form {
+        padding: 18px;
+    }
+}
+
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .logo {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            nav a {
+                font-size: 14px;
+                padding: 8px;
+            }
+
+            .service-hero {
+                padding: 45px 15px;
+            }
+
+            .service-hero h1 {
+                font-size: 27px;
+            }
+
+            .service-container {
+                width: 94%;
+                margin: 20px auto;
+            }
+
+            .service-section {
+                padding: 17px;
+            }
+
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            table {
+                font-size: 13px;
+            }
+        }
+        .language-switch {
+    display: flex;
+    gap: 6px;
+}
+
+.language-switch button {
+    padding: 8px 12px;
+    border: 1px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+    background: transparent;
+    color: white;
+}
+
+.language-switch button:hover {
+    background: #f0a500;
+    color: #10243e;
+}
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <img src="image/icons/hajay4.jpg" alt="Haji Graphix Logo">
+            <h2>HAJI GRAPHIX & IT SOLUTIONS</h2>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about_us.html">About Us</a>
+            <a href="contacts_us.html">Contacts Us</a>
+            <a href="services.html" class="active">Services</a>
+            <div class="language-switch">
+    <button type="button" onclick="changeLanguage('en')">English</button>
+    <button type="button" onclick="changeLanguage('sw')">Kiswahili</button>
+</div>
+
+
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="service-hero">
+        <h1>Our IT Services</h1>
+        <p>
+            Professional technology solutions, computer support,
+            software installation and network configuration services.
+        </p>
+    </section>
+
+    <main class="service-container">
+
+        <!-- WINDOWS INSTALLATION -->
+        <section class="service-section">
+
+            <h2>1. Windows & Software Installation</h2>
+
+            <p>
+                We provide computer operating system installation,
+                software setup, driver installation and basic
+                computer maintenance services.
+            </p>
+
+            <h3>Required Tools</h3>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <h3>USB Flash Drive</h3>
+                    <p>
+                        Used to prepare installation media.
+                        A suitable capacity depends on the Windows version.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Windows ISO File</h3>
+                    <p>
+                        An operating system installation image
+                        obtained from an official Microsoft source.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Rufus / Ventoy</h3>
+                    <p>
+                        Tools used to create bootable USB installation media.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Data Backup</h3>
+                    <p>
+                        External storage or another safe location
+                        for backing up important files.
+                    </p>
+                </div>
+
+            </div>
+
+            <h3>Before Installing Windows</h3>
+
+            <ul>
+                <li>Confirm the computer specifications.</li>
+                <li>Check the required Windows version.</li>
+                <li>Back up important user documents and files.</li>
+                <li>Check storage capacity and disk condition.</li>
+                <li>Ensure that the installation media is ready.</li>
+                <li>Obtain permission from the computer owner.</li>
+            </ul>
+
+            <h3>Preparing a Bootable USB</h3>
+
+            <ol>
+                <li>Connect a suitable USB flash drive.</li>
+                <li>Open Rufus or Ventoy.</li>
+                <li>Select the correct USB device.</li>
+                <li>Select the Windows ISO file.</li>
+                <li>Choose the partition scheme compatible with the computer.</li>
+                <li>Review the settings and start the process.</li>
+            </ol>
+
+            <div class="notice">
+                <strong>Important:</strong>
+                Creating a bootable USB may erase existing files
+                on the USB drive. Back up its contents first.
+            </div>
+
+            <h3>Common Boot Menu Keys</h3>
+
+            <div class="table-wrapper">
+                <table>
+                    <tr>
+                        <th>Computer Brand</th>
+                        <th>Common Boot Menu Key</th>
+                    </tr>
+
+                    <tr>
+                        <td>HP</td>
+                        <td>F9 or Esc</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dell</td>
+                        <td>F12</td>
+                    </tr>
+
+                    <tr>
+                        <td>Lenovo</td>
+                        <td>F12 or Fn + F12</td>
+                    </tr>
+
+                    <tr>
+                        <td>Acer</td>
+                        <td>F12</td>
+                    </tr>
+
+                    <tr>
+                        <td>Toshiba</td>
+                        <td>F12</td>
+                    </tr>
+
+                    <tr>
+                        <td>ASUS</td>
+                        <td>Esc or F8</td>
+                    </tr>
+                </table>
+            </div>
+
+            <p>
+                <strong>Note:</strong> Keys may vary depending on the
+                computer model. Check the manufacturer's documentation.
+            </p>
+
+            <h3>Windows Installation Overview</h3>
+
+            <ol>
+                <li>Start the computer using the prepared installation media.</li>
+                <li>Select the language and keyboard settings.</li>
+                <li>Follow the Windows installation instructions.</li>
+                <li>Carefully review storage and partition options.</li>
+                <li>Complete the installation process.</li>
+                <li>Configure the user account and system settings.</li>
+                <li>Install required drivers and updates.</li>
+            </ol>
+
+            <div class="notice">
+                <strong>Data Safety:</strong>
+                Storage formatting and partition changes can permanently
+                remove files. Confirm backups and obtain the owner's approval
+                before making these changes.
+            </div>
+
+            <h3>Driver Installation</h3>
+
+            <p>
+                Drivers help the operating system communicate with
+                computer hardware.
+            </p>
+
+            <ul>
+                <li>Network / Wi-Fi drivers</li>
+                <li>Audio drivers</li>
+                <li>Graphics drivers</li>
+                <li>Bluetooth drivers</li>
+                <li>Chipset drivers</li>
+                <li>Touchpad drivers</li>
+            </ul>
+
+            <h3>Common Software Installation</h3>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <h3>Microsoft Office</h3>
+                    <p>For documents, spreadsheets and presentations.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Google Chrome</h3>
+                    <p>For browsing the internet.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>PDF Reader</h3>
+                    <p>For viewing and managing PDF documents.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>VLC Media Player</h3>
+                    <p>For playing audio and video files.</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>WinRAR</h3>
+                    <p>For extracting and managing compressed files.</p>
+                </div>
+
+            </div>
+
+            <div class="security-notice">
+                <strong>Software Safety:</strong>
+                Use genuine software, official download sources
+                and valid licences. Avoid unknown installers.
+            </div>
+
+        </section>
+
+
+        <!-- ROUTER CONFIGURATION -->
+        <section class="service-section">
+
+            <h2>2. Router & Access Point Configuration</h2>
+
+            <p>
+                We provide basic networking setup, router configuration,
+                wireless network setup and access point configuration
+                to improve network connectivity.
+            </p>
+
+            <h3>Networking Equipment</h3>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <h3>Router</h3>
+                    <p>
+                        Connects different networks and manages
+                        internet traffic.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Access Point</h3>
+                    <p>
+                        Provides wireless network access to devices.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Ethernet Cable</h3>
+                    <p>
+                        Connects network devices through wired connections.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Computer / Laptop</h3>
+                    <p>
+                        Used to access authorized network management settings.
+                    </p>
+                </div>
+
+            </div>
+
+            <h3>Common Router Management Addresses</h3>
+
+            <div class="table-wrapper">
+                <table>
+                    <tr>
+                        <th>Router Brand</th>
+                        <th>Common Management Address</th>
+                    </tr>
+
+                    <tr>
+                        <td>TP-Link</td>
+                        <td>192.168.0.1 / 192.168.1.1</td>
+                    </tr>
+
+                    <tr>
+                        <td>D-Link</td>
+                        <td>192.168.0.1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Huawei</td>
+                        <td>192.168.3.1 / 192.168.1.1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tenda</td>
+                        <td>192.168.0.1</td>
+                    </tr>
+
+                    <tr>
+                        <td>ZTE</td>
+                        <td>192.168.1.1</td>
+                    </tr>
+
+                    <tr>
+                        <td>MikroTik</td>
+                        <td>192.168.88.1 (common default)</td>
+                    </tr>
+                </table>
+            </div>
+
+            <p>
+                These are common examples, not guaranteed addresses.
+                The correct management address depends on the model
+                and network configuration.
+            </p>
+
+            <div class="security-notice">
+                <strong>Authorized Access Only:</strong>
+                Configure only routers and networks that you own
+                or have permission to manage. Use the credentials
+                provided by the owner or network administrator.
+                Never assume that default login details are still active.
+            </div>
+
+            <h3>Basic Router Configuration</h3>
+
+            <ol>
+                <li>Connect to the router using an authorized connection.</li>
+                <li>Identify the router's management IP address.</li>
+                <li>Open the management interface.</li>
+                <li>Log in using authorized administrator credentials.</li>
+                <li>Configure the internet connection according to the ISP settings.</li>
+                <li>Set a unique wireless network name (SSID).</li>
+                <li>Enable WPA2 or WPA3 wireless security where supported.</li>
+                <li>Set a strong Wi-Fi password.</li>
+                <li>Save the configuration and test connectivity.</li>
+            </ol>
+
+            <h3>Access Point (AP) Configuration</h3>
+
+            <p>
+                An access point extends wireless coverage by allowing
+                devices in another area to connect to the network.
+            </p>
+
+            <ol>
+                <li>Use a compatible additional router or access point.</li>
+                <li>Check whether the device supports Access Point Mode.</li>
+                <li>Connect it to the main network as specified by the manufacturer.</li>
+                <li>Configure its wireless network settings.</li>
+                <li>Use suitable network settings to avoid IP conflicts.</li>
+                <li>Test wireless coverage and internet connectivity.</li>
+            </ol>
+
+            <h3>Important Networking Concepts</h3>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <h3>WAN Port</h3>
+                    <p>
+                        The Wide Area Network port is commonly used
+                        to connect a router to an internet source.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>LAN Port</h3>
+                    <p>
+                        The Local Area Network port connects devices
+                        within a local network.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>DHCP</h3>
+                    <p>
+                        Automatically assigns IP addresses
+                        to devices on a network.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <h3>SSID</h3>
+                    <p>
+                        The name displayed when users search
+                        for available Wi-Fi networks.
+                    </p>
+                </div>
+
+            </div>
+
+            <h3>2.4GHz vs 5GHz Wi-Fi</h3>
+
+            <div class="table-wrapper">
+                <table>
+                    <tr>
+                        <th>Feature</th>
+                        <th>2.4GHz</th>
+                        <th>5GHz</th>
+                    </tr>
+
+                    <tr>
+                        <td>Coverage</td>
+                        <td>Generally longer range</td>
+                        <td>Generally shorter range</td>
+                    </tr>
+
+                    <tr>
+                        <td>Speed</td>
+                        <td>Usually lower</td>
+                        <td>Can provide higher speeds</td>
+                    </tr>
+
+                    <tr>
+                        <td>Interference</td>
+                        <td>Often more interference</td>
+                        <td>Often less interference</td>
+                    </tr>
+
+                    <tr>
+                        <td>Best Use</td>
+                        <td>Longer-distance connections</td>
+                        <td>Nearby high-speed connections</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3>Technical Interview Questions & Answers</h3>
+
+            <div class="question-card">
+                <h4>1. What is a router?</h4>
+                <p>
+                    A router is a networking device that connects
+                    different networks and forwards data between them.
+                </p>
+            </div>
+
+            <div class="question-card">
+                <h4>2. What is an access point?</h4>
+                <p>
+                    An access point is a networking device that
+                    allows wireless devices to connect to a network.
+                </p>
+            </div>
+
+            <div class="question-card">
+                <h4>3. What is DHCP?</h4>
+                <p>
+                    DHCP stands for Dynamic Host Configuration Protocol.
+                    It automatically assigns IP configuration to devices.
+                </p>
+            </div>
+
+            <div class="question-card">
+                <h4>4. What is the difference between WAN and LAN?</h4>
+                <p>
+                    WAN connects a local network to an external network,
+                    while LAN connects devices within a local network.
+                </p>
+            </div>
+
+            <div class="question-card">
+                <h4>5. What is the difference between 2.4GHz and 5GHz?</h4>
+                <p>
+                    2.4GHz generally provides wider coverage, while
+                    5GHz can provide higher speeds over shorter distances.
+                </p>
+            </div>
+
+        </section>
+
+
+<!-- SERVICE REQUEST FORM -->
+<section class="request-form">
+
+    <h2>Request Our Services</h2>
+
+    <p>
+        Please complete the form below to request
+        technical support from Haji Graphix & IT Solutions.
+    </p>
+
+    <form action="https://formsubmit.co/hajimtepela633@gmail.com"
+          method="POST">
+
+        <!-- EMAIL SETTINGS -->
+        <input type="hidden" name="_subject"
+               value="New IT Service Request">
+
+        <input type="hidden" name="_template"
+               value="table">
+
+        <input type="hidden" name="_captcha"
+               value="true">
+
+        <!-- CUSTOMER DETAILS -->
+        <h3>Customer Information</h3>
+
+        <div class="form-group">
+            <label for="fullname">Full Name *</label>
+            <input type="text" id="fullname"
+                   name="Full Name"
+                   placeholder="Enter your full name"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone"
+                   name="Phone Number"
+                   placeholder="Example: 255XXXXXXXXX"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email"
+                   name="Customer Email"
+                   placeholder="Enter your email address"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label for="location">Location *</label>
+            <input type="text" id="location"
+                   name="Location"
+                   placeholder="Enter your location"
+                   required>
+        </div>
+
+        <!-- SERVICE CATEGORY -->
+        <h3>Choose Your Service</h3>
+
+        <div class="form-group">
+            <label for="service">Service Category *</label>
+
+            <select id="service" name="Service Category" required>
+                <option value="">-- Select a Service --</option>
+                <option value="Windows Installation">Windows Installation</option>
+                <option value="Software Installation">Software Installation</option>
+                <option value="Computer Troubleshooting">Computer Troubleshooting</option>
+                <option value="Driver Installation">Driver Installation</option>
+                <option value="Router Configuration">Router Configuration</option>
+                <option value="Access Point Configuration">Access Point Configuration</option>
+                <option value="Wi-Fi Problems">Wi-Fi Problems</option>
+                <option value="Network Troubleshooting">Network Troubleshooting</option>
+                <option value="Other IT Services">Other IT Services</option>
+            </select>
+        </div>
+
+        <!-- ADDITIONAL SERVICES -->
+        <h3>Additional Services</h3>
+
+        <p>Select any additional services you need:</p>
+
+        <div class="checkbox-group">
+
+            <label>
+                <input type="checkbox" name="Additional Services[]" value="Data Backup">
+                Data Backup
+            </label>
+
+            <label>
+                <input type="checkbox" name="Additional Services[]" value="Microsoft Office Installation">
+                Microsoft Office Installation
+            </label>
+
+            <label>
+                <input type="checkbox" name="Additional Services[]" value="Browser Installation">
+                Browser Installation
+            </label>
+
+            <label>
+                <input type="checkbox" name="Additional Services[]" value="Driver Installation">
+                Driver Installation
+            </label>
+
+            <label>
+                <input type="checkbox" name="Additional Services[]" value="PDF Reader Installation">
+                PDF Reader Installation
+            </label>
+
+            <label>
+                <input type="checkbox" name="Additional Services[]" value="Wi-Fi Setup">
+                Wi-Fi Setup
+            </label>
+
+            <label>
+                <input type="checkbox" name="Additional Services[]" value="Network Security Setup">
+                Network Security Setup
+            </label>
+
+        </div>
+
+        <!-- CONTACT PREFERENCE -->
+        <h3>Preferred Contact Method</h3>
+
+        <div class="form-group">
+            <label for="contact">How should we contact you?</label>
+
+            <select id="contact" name="Preferred Contact Method" required>
+                <option value="">-- Choose Contact Method --</option>
+                <option value="Phone Call">Phone Call</option>
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="Email">Email</option>
+            </select>
+        </div>
+
+        <!-- PROBLEM DESCRIPTION -->
+        <div class="form-group">
+            <label for="description">Describe Your Problem *</label>
+
+            <textarea id="description"
+                      name="Problem Description"
+                      placeholder="Explain the problem or service you need..."
+                      required></textarea>
+        </div>
+
+        <button type="submit" class="submit-request">
+            Submit Request
+        </button>
+
+    </form>
+
+</section>
+
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section">
+
+            <h2>Need IT Support?</h2>
+
+            <p>
+                Contact us for computer support, software installation
+                and networking services.
+            </p>
+
+            <a href="contacts_us.html" class="contact-btn">
+                Contact Us
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Haji Graphix & IT Solutions.
+            All Rights Reserved.
+        </p>
+
+        <div class="social-links">
+
+            <a href="https://www.facebook.com/" target="_blank"
+               rel="noopener noreferrer">
+                <img src="image/icons/facebook.svg" alt="Facebook">
+            </a>
+
+            <a href="https://www.instagram.com/" target="_blank"
+               rel="noopener noreferrer">
+                <img src="image/icons/instagram.svg" alt="Instagram">
+            </a>
+
+            <a href="https://twitter.com/" target="_blank"
+               rel="noopener noreferrer">
+                <img src="image/icons/twitter.svg" alt="Twitter">
+            </a>
+
+        </div>
+
+        <p>Designed by Haji Mtepela</p>
+
+    </footer>
+    
+
+<script>
+const translations = {
+    "Our IT Services": "Huduma Zetu za TEHAMA",
+    "Professional technology solutions, computer support, software installation and network configuration services.": "Huduma za kitaalamu za teknolojia, msaada wa kompyuta, usakinishaji wa programu na usanidi wa mitandao.",
+    "1. Windows & Software Installation": "1. Usakinishaji wa Windows na Programu",
+    "We provide computer operating system installation, software setup, driver installation and basic computer maintenance services.": "Tunatoa huduma za kusakinisha mfumo endeshi wa kompyuta, programu, viendeshi (drivers) na matengenezo ya msingi ya kompyuta.",
+    "Required Tools": "Vifaa Vinavyohitajika",
+    "USB Flash Drive": "Diski ya USB (Flash)",
+    "Used to prepare installation media. A suitable capacity depends on the Windows version.": "Hutumika kuandaa kifaa cha kusakinishia Windows. Uwezo unaofaa hutegemea toleo la Windows.",
+    "Windows ISO File": "Faili la Windows ISO",
+    "An operating system installation image obtained from an official Microsoft source.": "Picha ya mfumo endeshi inayopatikana kutoka chanzo rasmi cha Microsoft.",
+    "Rufus / Ventoy": "Rufus / Ventoy",
+    "Tools used to create bootable USB installation media.": "Programu zinazotumika kutengeneza USB inayoweza kuwasha kompyuta kwa ajili ya usakinishaji.",
+    "Data Backup": "Kuhifadhi Nakala ya Data",
+    "External storage or another safe location for backing up important files.": "Kifaa cha nje au sehemu salama ya kuhifadhi nakala za mafaili muhimu.",
+    "Before Installing Windows": "Kabla ya Kusakinisha Windows",
+    "Confirm the computer specifications.": "Thibitisha uwezo na sifa za kompyuta.",
+    "Check the required Windows version.": "Angalia toleo la Windows linalohitajika.",
+    "Back up important user documents and files.": "Hifadhi nakala za nyaraka na mafaili muhimu ya mtumiaji.",
+    "Check storage capacity and disk condition.": "Kagua nafasi ya hifadhi na hali ya diski.",
+    "Ensure that the installation media is ready.": "Hakikisha kifaa cha kusakinishia kipo tayari.",
+    "Obtain permission from the computer owner.": "Pata ruhusa kutoka kwa mmiliki wa kompyuta.",
+    "Preparing a Bootable USB": "Kuandaa USB ya Kusakinishia",
+    "Connect a suitable USB flash drive.": "Unganisha USB flash inayofaa.",
+    "Open Rufus or Ventoy.": "Fungua Rufus au Ventoy.",
+    "Select the correct USB device.": "Chagua kifaa sahihi cha USB.",
+    "Select the Windows ISO file.": "Chagua faili la Windows ISO.",
+    "Choose the partition scheme compatible with the computer.": "Chagua mpangilio wa partition unaoendana na kompyuta.",
+    "Review the settings and start the process.": "Kagua mipangilio kisha anza mchakato.",
+    "Important:": "Muhimu:",
+    "Creating a bootable USB may erase existing files on the USB drive. Back up its contents first.": "Kutengeneza USB ya kusakinishia kunaweza kufuta mafaili yaliyomo. Hifadhi nakala zake kwanza.",
+    "Common Boot Menu Keys": "Vitufe vya Kawaida vya Boot Menu",
+    "Computer Brand": "Aina ya Kompyuta",
+    "Common Boot Menu Key": "Kitufe cha Kawaida cha Boot Menu",
+    "Note:": "Kumbuka:",
+    "Keys may vary depending on the computer model. Check the manufacturer's documentation.": "Vitufe vinaweza kutofautiana kulingana na modeli ya kompyuta. Angalia mwongozo wa mtengenezaji.",
+    "Windows Installation Overview": "Muhtasari wa Usakinishaji wa Windows",
+    "Start the computer using the prepared installation media.": "Washa kompyuta kwa kutumia kifaa cha usakinishaji kilichoandaliwa.",
+    "Select the language and keyboard settings.": "Chagua lugha na mipangilio ya kibodi.",
+    "Follow the Windows installation instructions.": "Fuata maelekezo ya usakinishaji wa Windows.",
+    "Carefully review storage and partition options.": "Kagua kwa makini chaguo za hifadhi na partition.",
+    "Complete the installation process.": "Kamilisha mchakato wa usakinishaji.",
+    "Configure the user account and system settings.": "Weka akaunti ya mtumiaji na mipangilio ya mfumo.",
+    "Install required drivers and updates.": "Sakinisha drivers na masasisho yanayohitajika.",
+    "Data Safety:": "Usalama wa Data:",
+    "Storage formatting and partition changes can permanently remove files. Confirm backups and obtain the owner's approval before making these changes.": "Ku-format hifadhi au kubadilisha partition kunaweza kufuta mafaili kabisa. Hakikisha nakala zimehifadhiwa na upate idhini ya mmiliki kabla ya kufanya mabadiliko hayo.",
+    "Driver Installation": "Usakinishaji wa Drivers",
+    "Drivers help the operating system communicate with computer hardware.": "Drivers husaidia mfumo endeshi kuwasiliana na vifaa vya ndani vya kompyuta.",
+    "Network / Wi-Fi drivers": "Drivers za Mtandao / Wi-Fi",
+    "Audio drivers": "Drivers za Sauti",
+    "Graphics drivers": "Drivers za Picha (Graphics)",
+    "Bluetooth drivers": "Drivers za Bluetooth",
+    "Chipset drivers": "Drivers za Chipset",
+    "Touchpad drivers": "Drivers za Touchpad",
+    "Common Software Installation": "Usakinishaji wa Programu za Kawaida",
+    "For documents, spreadsheets and presentations.": "Kwa nyaraka, majedwali na mawasilisho.",
+    "For browsing the internet.": "Kwa kuvinjari intaneti.",
+    "For viewing and managing PDF documents.": "Kwa kufungua na kusimamia nyaraka za PDF.",
+    "For playing audio and video files.": "Kwa kucheza mafaili ya sauti na video.",
+    "For extracting and managing compressed files.": "Kwa kufungua na kusimamia mafaili yaliyobanwa.",
+    "Software Safety:": "Usalama wa Programu:",
+    "Use genuine software, official download sources and valid licences. Avoid unknown installers.": "Tumia programu halisi, vyanzo rasmi vya upakuaji na leseni halali. Epuka programu kutoka vyanzo visivyojulikana.",
+    "2. Router & Access Point Configuration": "2. Usanidi wa Router na Access Point",
+    "We provide basic networking setup, router configuration, wireless network setup and access point configuration to improve network connectivity.": "Tunatoa usanidi wa msingi wa mitandao, router, mtandao usiotumia waya na access point ili kuboresha muunganisho wa mtandao.",
+    "Networking Equipment": "Vifaa vya Mitandao",
+    "Router": "Router",
+    "Connects different networks and manages internet traffic.": "Huunganisha mitandao tofauti na kusimamia mawasiliano ya intaneti.",
+    "Access Point": "Access Point",
+    "Provides wireless network access to devices.": "Huwezesha vifaa kuunganishwa na mtandao wa bila waya.",
+    "Ethernet Cable": "Kebo ya Ethernet",
+    "Connects network devices through wired connections.": "Huunganisha vifaa vya mtandao kwa kutumia waya.",
+    "Computer / Laptop": "Kompyuta / Laptop",
+    "Used to access authorized network management settings.": "Hutumika kufungua mipangilio ya usimamizi wa mtandao kwa ruhusa.",
+    "Common Router Management Addresses": "Anwani za Kawaida za Kusimamia Router",
+    "Router Brand": "Aina ya Router",
+    "Common Management Address": "Anwani ya Kawaida ya Usimamizi",
+    "These are common examples, not guaranteed addresses. The correct management address depends on the model and network configuration.": "Hizi ni mifano ya anwani zinazotumika mara nyingi, si za uhakika kwa kila kifaa. Anwani sahihi hutegemea modeli na usanidi wa mtandao.",
+    "Authorized Access Only:": "Ufikiaji kwa Ruhusa Pekee:",
+    "Configure only routers and networks that you own or have permission to manage. Use the credentials provided by the owner or network administrator. Never assume that default login details are still active.": "Sanidi router na mitandao unayomiliki au uliyopewa ruhusa ya kusimamia pekee. Tumia taarifa za kuingia ulizopewa na mmiliki au msimamizi wa mtandao. Usidhani kuwa taarifa za awali za kuingia bado zinatumika.",
+    "Basic Router Configuration": "Usanidi wa Msingi wa Router",
+    "Connect to the router using an authorized connection.": "Unganisha kwenye router kwa njia iliyoidhinishwa.",
+    "Identify the router's management IP address.": "Tambua IP address ya usimamizi wa router.",
+    "Open the management interface.": "Fungua ukurasa wa usimamizi wa router.",
+    "Log in using authorized administrator credentials.": "Ingia kwa kutumia taarifa halali za msimamizi.",
+    "Configure the internet connection according to the ISP settings.": "Sanidi muunganisho wa intaneti kulingana na mipangilio ya mtoa huduma (ISP).",
+    "Set a unique wireless network name (SSID).": "Weka jina la kipekee la mtandao wa Wi-Fi (SSID).",
+    "Enable WPA2 or WPA3 wireless security where supported.": "Washa usalama wa Wi-Fi wa WPA2 au WPA3 pale unapoungwa mkono.",
+    "Set a strong Wi-Fi password.": "Weka nenosiri imara la Wi-Fi.",
+    "Save the configuration and test connectivity.": "Hifadhi mipangilio na jaribu muunganisho.",
+    "Access Point (AP) Configuration": "Usanidi wa Access Point (AP)",
+    "An access point extends wireless coverage by allowing devices in another area to connect to the network.": "Access Point huongeza eneo la mtandao wa Wi-Fi kwa kuruhusu vifaa vilivyo sehemu nyingine kuunganishwa kwenye mtandao.",
+    "Use a compatible additional router or access point.": "Tumia router ya ziada au access point inayooana.",
+    "Check whether the device supports Access Point Mode.": "Angalia kama kifaa kinaunga mkono Access Point Mode.",
+    "Connect it to the main network as specified by the manufacturer.": "Kiunganishe kwenye mtandao mkuu kulingana na maelekezo ya mtengenezaji.",
+    "Configure its wireless network settings.": "Sanidi mipangilio yake ya mtandao wa Wi-Fi.",
+    "Use suitable network settings to avoid IP conflicts.": "Tumia mipangilio sahihi ya mtandao ili kuepuka mgongano wa IP.",
+    "Test wireless coverage and internet connectivity.": "Jaribu eneo la Wi-Fi na muunganisho wa intaneti.",
+    "Important Networking Concepts": "Dhana Muhimu za Mitandao",
+    "WAN Port": "Mlango wa WAN",
+    "The Wide Area Network port is commonly used to connect a router to an internet source.": "Mlango wa WAN hutumika mara nyingi kuunganisha router na chanzo cha intaneti.",
+    "LAN Port": "Mlango wa LAN",
+    "The Local Area Network port connects devices within a local network.": "Mlango wa LAN huunganisha vifaa ndani ya mtandao wa eneo husika.",
+    "DHCP": "DHCP",
+    "Automatically assigns IP addresses to devices on a network.": "Hugawa IP address kiotomatiki kwa vifaa vilivyo kwenye mtandao.",
+    "SSID": "SSID",
+    "The name displayed when users search for available Wi-Fi networks.": "Jina linaloonekana watumiaji wanapotafuta mitandao ya Wi-Fi inayopatikana.",
+    "2.4GHz vs 5GHz Wi-Fi": "Wi-Fi ya 2.4GHz dhidi ya 5GHz",
+    "Feature": "Kipengele",
+    "Coverage": "Wigo wa Mawasiliano",
+    "Generally longer range": "Kwa kawaida hufika mbali zaidi",
+    "Generally shorter range": "Kwa kawaida hufika umbali mfupi zaidi",
+    "Speed": "Kasi",
+    "Usually lower": "Kwa kawaida ni ndogo",
+    "Can provide higher speeds": "Inaweza kutoa kasi kubwa zaidi",
+    "Interference": "Muingiliano wa Mawimbi",
+    "Often more interference": "Mara nyingi muingiliano ni mkubwa zaidi",
+    "Often less interference": "Mara nyingi muingiliano ni mdogo zaidi",
+    "Best Use": "Matumizi Bora",
+    "Longer-distance connections": "Muunganisho wa umbali mrefu",
+    "Nearby high-speed connections": "Muunganisho wa kasi kwa vifaa vilivyo karibu",
+    "Technical Interview Questions & Answers": "Maswali na Majibu ya Mahojiano ya Kiufundi",
+    "1. What is a router?": "1. Router ni nini?",
+    "A router is a networking device that connects different networks and forwards data between them.": "Router ni kifaa cha mtandao kinachounganisha mitandao tofauti na kusafirisha data kati yake.",
+    "2. What is an access point?": "2. Access Point ni nini?",
+    "An access point is a networking device that allows wireless devices to connect to a network.": "Access Point ni kifaa cha mtandao kinachoruhusu vifaa vya Wi-Fi kuunganishwa kwenye mtandao.",
+    "3. What is DHCP?": "3. DHCP ni nini?",
+    "DHCP stands for Dynamic Host Configuration Protocol. It automatically assigns IP configuration to devices.": "DHCP ni kifupi cha Dynamic Host Configuration Protocol. Hugawa mipangilio ya IP kiotomatiki kwa vifaa.",
+    "4. What is the difference between WAN and LAN?": "4. Kuna tofauti gani kati ya WAN na LAN?",
+    "WAN connects a local network to an external network, while LAN connects devices within a local network.": "WAN huunganisha mtandao wa eneo husika na mtandao wa nje, wakati LAN huunganisha vifaa ndani ya mtandao wa eneo husika.",
+    "5. What is the difference between 2.4GHz and 5GHz?": "5. Kuna tofauti gani kati ya 2.4GHz na 5GHz?",
+    "2.4GHz generally provides wider coverage, while 5GHz can provide higher speeds over shorter distances.": "2.4GHz kwa kawaida hufika eneo kubwa zaidi, wakati 5GHz inaweza kutoa kasi kubwa kwa umbali mfupi.",
+    "Request Our Services": "Omba Huduma Zetu",
+    "Please complete the form below to request technical support from Haji Graphix & IT Solutions.": "Tafadhali jaza fomu hapa chini kuomba msaada wa kiufundi kutoka Haji Graphix & IT Solutions.",
+    "Customer Information": "Taarifa za Mteja",
+    "Full Name *": "Jina Kamili *",
+    "Phone Number *": "Namba ya Simu *",
+    "Email Address *": "Anwani ya Barua Pepe *",
+    "Location *": "Mahali Ulipo *",
+    "Choose Your Service": "Chagua Huduma Unayohitaji",
+    "Service Category *": "Aina ya Huduma *",
+    "-- Select a Service --": "-- Chagua Huduma --",
+    "Windows Installation": "Usakinishaji wa Windows",
+    "Software Installation": "Usakinishaji wa Programu",
+    "Computer Troubleshooting": "Utatuzi wa Matatizo ya Kompyuta",
+    "Router Configuration": "Usanidi wa Router",
+    "Access Point Configuration": "Usanidi wa Access Point",
+    "Wi-Fi Problems": "Matatizo ya Wi-Fi",
+    "Network Troubleshooting": "Utatuzi wa Matatizo ya Mtandao",
+    "Other IT Services": "Huduma Nyingine za TEHAMA",
+    "Additional Services": "Huduma za Ziada",
+    "Select any additional services you need:": "Chagua huduma nyingine za ziada unazohitaji:",
+    "Microsoft Office Installation": "Usakinishaji wa Microsoft Office",
+    "Browser Installation": "Usakinishaji wa Kivinjari",
+    "PDF Reader Installation": "Usakinishaji wa PDF Reader",
+    "Wi-Fi Setup": "Usanidi wa Wi-Fi",
+    "Network Security Setup": "Usanidi wa Usalama wa Mtandao",
+    "Preferred Contact Method": "Njia Unayopendelea Kuwasiliana",
+    "How should we contact you?": "Tuwasiliane nawe kupitia njia gani?",
+    "-- Choose Contact Method --": "-- Chagua Njia ya Mawasiliano --",
+    "Phone Call": "Simu",
+    "WhatsApp": "WhatsApp",
+    "Email": "Barua Pepe",
+    "Describe Your Problem *": "Eleza Tatizo Lako *",
+    "Submit Request": "Tuma Ombi",
+    "Need IT Support?": "Unahitaji Msaada wa TEHAMA?",
+    "Contact us for computer support, software installation and networking services.": "Wasiliana nasi kwa msaada wa kompyuta, usakinishaji wa programu na huduma za mitandao.",
+    "Contact Us": "Wasiliana Nasi",
+    "All Rights Reserved.": "Haki Zote Zimehifadhiwa.",
+    "Designed by Haji Mtepela": "Imesanifiwa na Haji Mtepela",
+    "Home": "Mwanzo",
+    "About Us": "Kuhusu Sisi",
+    "Contacts Us": "Mawasiliano",
+    "Services": "Huduma",
+    "© 2026 Haji Graphix & IT Solutions.": "© 2026 Haji Graphix & IT Solutions."
+};
+
+const reverseTranslations = Object.fromEntries(
+    Object.entries(translations).map(([english, swahili]) => [swahili, english])
+);
+
+const placeholderTranslations = {
+    "Enter your full name": "Andika jina lako kamili",
+    "Example: 255XXXXXXXXX": "Mfano: 255XXXXXXXXX",
+    "Enter your email address": "Andika anwani yako ya barua pepe",
+    "Enter your location": "Andika mahali ulipo",
+    "Explain the problem or service you need...": "Eleza tatizo au huduma unayohitaji..."
+};
+
+const reversePlaceholders = Object.fromEntries(
+    Object.entries(placeholderTranslations).map(([english, swahili]) => [swahili, english])
+);
+
+function changeLanguage(language) {
+    const dictionary = language === "sw" ? translations : reverseTranslations;
+    const placeholders = language === "sw" ? placeholderTranslations : reversePlaceholders;
+
+    const walker = document.createTreeWalker(
+        document.body,
+        NodeFilter.SHOW_TEXT,
+        {
+            acceptNode(node) {
+                if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+                const parent = node.parentElement;
+                if (!parent || ["SCRIPT", "STYLE", "NOSCRIPT"].includes(parent.tagName)) {
+                    return NodeFilter.FILTER_REJECT;
+                }
+                return NodeFilter.FILTER_ACCEPT;
+            }
+        }
+    );
+
+    let node;
+    while ((node = walker.nextNode())) {
+        const original = node.nodeValue;
+        const trimmed = original.trim();
+        const normalized = trimmed.replace(/\\s+/g, " ");
+        if (dictionary[normalized]) {
+            node.nodeValue = original.replace(trimmed, dictionary[normalized]);
+        }
+    }
+
+    document.querySelectorAll("[placeholder]").forEach((field) => {
+        const current = field.getAttribute("placeholder");
+        if (placeholders[current]) {
+            field.setAttribute("placeholder", placeholders[current]);
+        }
+    });
+
+    document.documentElement.lang = language;
+}
+</script>
+
+</body>
+</html>
